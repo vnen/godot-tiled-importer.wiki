@@ -98,7 +98,7 @@ root
 
 To find the objects' metadata, we can either retrieve them by name, or traverse the node tree and go down 3 levels from the root.
 
-You can use Tiled's custom properties stores as metadata to know which scene to import. Preload the nodes to instantiate, traverse the scene tree, read the imported node's metadata and add new nodes based on that. Here's a basic example to show the logic:
+You can use Tiled's custom properties stores as metadata to know which scene to import. Preload the nodes to instantiate, traverse the scene tree, read the imported node's metadata and add new nodes based on that. Here's a commented example to show the logic:
 
 ```py
 extends Node
