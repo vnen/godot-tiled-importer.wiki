@@ -1,7 +1,7 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Contents**
 
-- [Modifying the imported level](#modifying-the-imported-level)
+- [Do not modify the imported level directly](#modifying-the-imported-level)
 - [How to edit your tileset's collision shapes](#how-to-edit-your-tilesets-collision-shapes)
 - [Object layers: supported types](#object-layers-supported-types)
 - [Custom properties](#custom-properties)
@@ -12,7 +12,7 @@
 <!-- markdown-toc end -->
 
 
-# Modifying the imported level #
+# Do not modify the imported level directly #
 
 Do not modify the imported scene directly. Instead, instantiate it or create a new scene inherited from it.
 If you do modify the source scene, all your changes will be lost next time you reimport.
