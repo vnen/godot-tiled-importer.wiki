@@ -11,13 +11,12 @@
 
 <!-- markdown-toc end -->
 
-
-# Do not modify the imported level directly #
+## Do not modify the imported level directly
 
 Do not modify the imported scene directly. Instead, instantiate it or create a new scene inherited from it.
 If you do modify the source scene, all your changes will be lost next time you reimport.
 
-# How to edit your tileset's collision shapes #
+## How to edit your tileset's collision shapes
 
 Starting with Tiled 1.0, tileset files are separate from maps. To edit the tileset's collisions, open it, click a tile to select it, and click on the "Tile Collision Editor" icon in the toolbar above the viewport.
 
@@ -29,8 +28,7 @@ Tip: you can copy and paste collision shapes between tiles. iIn the collision ed
 
 **Warning**: Godot only supports 1 collision shape per tile.
 
-
-# Object layers: supported types #
+## Object layers: supported types
 
 Any shape you draw in Tiled is called an "object". The addon treats them as collision shapes by default, but it can also turn them into navigation paths or light occluders in Godot. To do that, select the shape, and in the properties editor, fill one of 2 keywords in the "Type" field:
 
@@ -39,11 +37,11 @@ Any shape you draw in Tiled is called an "object". The addon treats them as coll
 
 Note this doesn't work with ellipses, as Godot doesn't support those shapes for navigation and light occluders. Also, if you use an object layer, you can't set its content as `navigation`.
 
-# Custom properties #
+## Custom properties
 
 You might want to add interactive elements built in Godot to your Tiled levels automatically: doors, lamps, chests, etc. You cannot do this directly from Tiled. However, the addon supports Tiled's object layers and custom properties. Using the Post-import script feature, you can add objects to your scene based on that. Note that Godot doesn't support metadata at the tile level, so it will only work with objects (_rectangles, polygons, etc._).
 
-## Add custom properties in Tiled ##
+### Add custom properties in Tiled
 
 Once you have an object layer, create an object using the tools in the toolbar above the viewport, and select it with the select tool (<kbd>S</kbd>). To add a custom property to it, head to the properties tab on the left, and find the blue "+" icon at the bottom.
 
@@ -51,7 +49,7 @@ Once you have an object layer, create an object using the tools in the toolbar a
 
 Name it as you'd like (you'll need the name to retrieve the property in GDscript), and give it a value if needed. Select multiple objects before you set a property to modify all selected objects.
 
-## Read the metadata in Godot ##
+### Read the metadata in Godot
 
 When you import the TMX file, make sure that the "custom properties" option is on. It is by default. If it's off, you will not get any metadata. If you already imported the TMX file, it will update automatically once you reopen the level's scene.
 
@@ -67,7 +65,7 @@ Object.has_meta( String name ) # returns true if the metadata exists
 
 For more information, check the [Object class](http://docs.godotengine.org/en/stable/classes/class_object.html) in the Godot reference.
 
-## Post-import script: modify the imported scene
+### Post-import script: modify the imported scene
 
 You can run any script with a post_import method. The plugin will pass it the imported scene, so you can append level elements built in Godot.
 
