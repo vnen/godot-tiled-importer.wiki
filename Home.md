@@ -30,7 +30,7 @@ Tip: you can copy and paste collision shapes between tiles. iIn the collision ed
 
 ## Object layers: supported types
 
-Any shape you draw in Tiled is called an "object". The addon treats them as collision shapes by default, but it can also turn them into navigation paths or light occluders in Godot. To do that, select the shape, and in the properties editor, fill one of 2 keywords in the "Type" field:
+Any shape you draw in Tiled is called an "object". The addon treats them as collision shapes by default, but it can also turn them into navigation paths or light occluders in Godot. To do that, select the shape, and in the properties editor, fill one of 2 keywords in the "Class" field:
 
 1. `navigation`
 1. `occluder`
